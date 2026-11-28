@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#09090c">
+  <meta name="description" content="CPM SELLER25 community car marketplace, designs and trading hub.">
+  <title>CPM SELLER25 | Garage Marketplace</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+  <header class="topbar">
+    <a class="brand" href="#"><span class="brand-mark">🔱</span><span>CPM <b>SELLER25</b><small>GARAGE MARKETPLACE</small></span></a>
+    <nav><a href="#market">Marketplace</a><a href="#designs">Design Lab</a><a href="#gallery">Gallery</a><a href="#support">Support</a></nav>
+    <div class="header-actions"><span id="user-label" class="user-label">Guest</span><button class="btn btn-outline" id="auth-open">SIGN IN</button><button class="btn btn-red" id="sell-open">+ SELL CAR</button></div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="pulse"></span> THE COMMUNITY GARAGE IS OPEN</div>
+        <h1>BUILD YOUR<br><em>LEGEND.</em></h1>
+        <p>Buy, sell, trade and customize your dream garage. One hub for the CPM community.</p>
+        <div class="hero-actions"><a class="btn btn-red btn-large" href="#market">EXPLORE CARS <span>↗</span></a><a class="btn btn-outline btn-large" href="#designs">ENTER DESIGN LAB</a></div>
+        <div class="hero-stats"><div><b id="stat-cars">—</b><small>GARAGE LISTINGS</small></div><div><b>24/7</b><small>COMMUNITY ACCESS</small></div><div><b>01</b><small>SELLER HUB</small></div></div>
+      </div>
+      <div class="hero-art"><div class="art-ring"></div><div class="art-tag">CPM / 25 <span>COLLECTION</span></div><div class="car-silhouette">🏎️</div><div class="art-bottom"><span>YOUR NEXT BUILD</span><b>STARTS HERE.</b></div></div>
+    </section>
+
+    <section class="section" id="market">
+      <div class="section-heading"><div><div class="eyebrow">01 / THE MARKET</div><h2>FIND YOUR <em>NEXT RIDE</em></h2></div><button class="btn btn-outline" id="refresh-market">↻ REFRESH</button></div>
+      <div class="filterbar"><input id="search" placeholder="Search cars, builds or keywords..."><select id="category"><option value="">All categories</option><option>Sports</option><option>Luxury</option><option>Off-road</option><option>Classic</option><option>Modified</option><option>Other</option></select><input id="max-price" type="number" min="0" placeholder="Max price"><button class="btn btn-red" id="search-btn">SEARCH</button></div>
+      <div id="market-grid" class="card-grid"><div class="empty-state">Loading garage listings...</div></div>
+    </section>
+
+    <section class="section feature-strip">
+      <div class="feature"><span>01</span><b>BUY & SELL</b><p>Browse community listings and publish your own garage cars.</p></div>
+      <div class="feature"><span>02</span><b>TRADE BUILDS</b><p>Send trade requests and manage offers from your account.</p></div>
+      <div class="feature"><span>03</span><b>CUSTOM STYLE</b><p>Explore stickers, liveries, modifications and upgrade ideas.</p></div>
+    </section>
+
+    <section class="section" id="designs">
+      <div class="section-heading"><div><div class="eyebrow">02 / THE WORKSHOP</div><h2>MODIFY YOUR <em>STYLE</em></h2></div><button class="btn btn-outline" id="design-add">+ ADD DESIGN</button></div>
+      <div class="design-tabs"><button class="tab active" data-type="">ALL DESIGNS</button><button class="tab" data-type="Sticker">STICKERS</button><button class="tab" data-type="Livery">LIVERIES</button><button class="tab" data-type="Modification">MODIFICATIONS</button><button class="tab" data-type="Upgrade">UPGRADES</button></div>
+      <div id="design-grid" class="card-grid"><div class="empty-state">Loading designs...</div></div>
+    </section>
+
+    <section class="section gallery-section" id="gallery">
+      <div class="section-heading"><div><div class="eyebrow">03 / COMMUNITY BUILDS</div><h2>GARAGE <em>GALLERY</em></h2></div></div>
+      <div class="gallery-grid"><div class="gallery-tile gallery-one"><span>01 / STREET</span><b>MAKE IT<br>PERSONAL</b></div><div class="gallery-tile gallery-two"><span>02 / TRACK</span><b>BUILT TO<br>STAND OUT</b></div><div class="gallery-tile gallery-three"><span>03 / OFF-ROAD</span><b>OWN THE<br>ROAD</b></div></div>
+      <p class="fineprint">Gallery panels are design placeholders. Add your own car screenshots through the design/listing image URL fields.</p>
+    </section>
+
+    <section class="section account-section">
+      <div><div class="eyebrow">04 / YOUR ACCOUNT</div><h2>YOUR GARAGE.<br><em>YOUR CONTROL.</em></h2><p>Sign in to manage listings, orders, trade requests and support tickets.</p></div>
+      <div class="account-actions"><button class="btn btn-red" id="my-orders">MY ORDERS</button><button class="btn btn-outline" id="my-trades">MY TRADES</button><button class="btn btn-outline" id="my-listings">MY LISTINGS</button><button class="btn btn-outline" id="admin-open">ADMIN DASHBOARD</button></div>
+    </section>
+
+    <section class="section support-section" id="support">
+      <div class="section-heading"><div><div class="eyebrow">05 / WE'RE HERE TO HELP</div><h2>CONTACT <em>SUPPORT</em></h2></div></div>
+      <form id="support-form" class="support-form"><input name="subject" placeholder="Subject" required maxlength="120"><textarea name="message" placeholder="Tell us how we can help..." required maxlength="2000"></textarea><button class="btn btn-red">SEND SUPPORT REQUEST</button></form>
+      <p class="fineprint">This is a community marketplace template. No official affiliation with the Car Parking Multiplayer game developers.</p>
+    </section>
+  </main>
+  <footer><a class="brand" href="#"><span class="brand-mark">🔱</span><span>CPM <b>SELLER25</b><small>GARAGE MARKETPLACE</small></span></a><span>COMMUNITY BUILDS. YOUR WAY.</span><span>© 2025–2026 CPM SELLER25</span></footer>
+
+  <dialog id="auth-modal" class="modal"><form id="auth-form" class="modal-box"><button type="button" class="modal-close" data-close>×</button><div class="eyebrow">MEMBER ACCESS</div><h2 id="auth-title">SIGN IN</h2><div id="signup-name-wrap" hidden><label>Name<input name="name" maxlength="60" placeholder="Your display name"></label></div><label>Email<input name="email" type="email" required placeholder="you@example.com"></label><label>Password<input name="password" type="password" minlength="8" required placeholder="At least 8 characters"></label><button class="btn btn-red full">CONTINUE</button><p class="switch-auth"><span id="auth-switch-text">New here?</span> <button type="button" id="auth-switch">CREATE ACCOUNT</button></p><p class="form-message" id="auth-message"></p></form></dialog>
+
+  <dialog id="listing-modal" class="modal"><form id="listing-form" class="modal-box"><button type="button" class="modal-close" data-close>×</button><div class="eyebrow">MARKETPLACE</div><h2>LIST YOUR CAR</h2><label>Car / build title<input name="title" required maxlength="100" placeholder="e.g. Custom sports build"></label><label>Category<select name="category"><option>Sports</option><option>Luxury</option><option>Off-road</option><option>Classic</option><option>Modified</option><option>Other</option></select></label><div class="two-inputs"><label>Price<input name="price" type="number" min="0" required></label><label>Currency<select name="currency"><option>PKR</option><option>USD</option></select></label></div><label>Image URL<input name="imageUrl" type="url" placeholder="https://..."></label><label>Description<textarea name="description" maxlength="1200" placeholder="Describe your car build"></textarea></label><button class="btn btn-red full">PUBLISH LISTING</button><p class="form-message" id="listing-message"></p></form></dialog>
+
+  <dialog id="design-modal" class="modal"><form id="design-form" class="modal-box"><button type="button" class="modal-close" data-close>×</button><div class="eyebrow">WORKSHOP</div><h2>ADD A DESIGN</h2><label>Design title<input name="title" required maxlength="100"></label><label>Type<select name="type"><option>Sticker</option><option>Livery</option><option>Modification</option><option>Upgrade</option></select></label><label>Price<input name="price" type="number" min="0" value="0"></label><label>Image URL<input name="imageUrl" type="url" placeholder="https://..."></label><label>Description<textarea name="description" maxlength="1000"></textarea></label><button class="btn btn-red full">PUBLISH DESIGN</button><p class="form-message" id="design-message"></p></form></dialog>
+
+  <dialog id="content-modal" class="modal"><div class="modal-box"><button type="button" class="modal-close" data-close>×</button><div id="content-body"></div></div></dialog>
+  <div id="toast" class="toast"></div>
+  <script src="/app.js"></script>
+</body></html>
